@@ -1,0 +1,54 @@
+<!-- LIVE STUDENTS COUNTER — PREMIUM 3+3 + CTA BELOW -->
+<div style="width:620px;height:280px;background:#fff4e1;border-radius:20px;padding:20px;box-shadow:0 14px 34px rgba(0,0,0,0.15);display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden;">
+
+  <!-- Logo -->
+  <img src="https://cdn.testbook.com/1763306859559-Supar%20Pass%20LIVE-3%20%282%29.svg/1763306861.svg%2Bxml"
+       style="width:60px;background:#fff;padding:6px;border-radius:12px;margin-bottom:6px;">
+
+  <!-- Title -->
+  <div style="font-size:26px;font-weight:800;color:#ff5a1f;margin-top:4px;">
+    👥 Students Learning Right Now
+  </div>
+
+  <!-- Counter -->
+  <div id="tb-live"
+       style="font-size:44px;font-weight:900;color:#333;margin-top:-6px;margin-bottom:6px;">
+  </div>
+
+  <!-- FEATURES (BIGGER + PREMIUM) -->
+  <div style="display:flex;justify-content:space-between;width:100%;padding:0 40px;margin-top:4px;">
+    
+    <!-- LEFT -->
+    <div style="text-align:left;font-size:16px;color:#2c1909;font-weight:700;line-height:1.6;">
+      ✔ Courses for 375+ Exams<br>
+      ✔ Live & Rec. Classes<br>
+      ✔ Practice Ques.
+    </div>
+
+    <!-- RIGHT -->
+    <div style="text-align:right;font-size:16px;color:#2c1909;font-weight:700;line-height:1.6;">
+      ✔ Study Notes<br>
+      ✔ PYPs<br>
+      ✔ Mock Tests
+    </div>
+  </div>
+
+  <!-- CTA BUTTON — MOVED DOWN -->
+  <a href="https://testbk.co/1f9wk" target="_blank"
+     style="background:#ff5a1f;color:#fff;padding:13px 34px;border-radius:50px;font-size:16px;font-weight:700;text-decoration:none;box-shadow:0 10px 22px rgba(255,90,31,0.45);margin-top:18px;">
+    Join Them for ₹1
+  </a>
+
+</div>
+
+<script>
+(function(){
+  let count = 50000 + Math.floor(Math.random()*800); 
+  function updateLive(){
+    count += Math.floor(Math.random()*2);
+    document.getElementById("tb-live").innerHTML = count.toLocaleString();
+  }
+  setInterval(updateLive,1500);
+  updateLive();
+})();
+</script>
